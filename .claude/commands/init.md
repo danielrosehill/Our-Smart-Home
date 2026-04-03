@@ -97,8 +97,9 @@ Once all sections are complete:
 1. Read `template.md` from this repository to use as the structural reference
 2. Generate a completed `my-home.md` file with all their actual information filled in, following the template structure exactly
 3. Remove any sections from the template that don't apply to their setup
-4. Ask the user to review the generated file
-5. After they confirm, save it and offer to commit and push
+4. Update `CLAUDE.md` in the repo root: under the "Agent Wiki Location" section, note that `my-home.md` exists and is the completed wiki profile. If the user also ran `/setup-wiki` and has a `wiki/` directory, note that too.
+5. Ask the user to review the generated file
+6. After they confirm, save it and offer to commit and push
 
 If the user doesn't know an answer or wants to skip a section, that's fine — leave a `TODO` placeholder so they can fill it in later.
 

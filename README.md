@@ -1,3 +1,5 @@
+[![Part of the Claude Code Repos Index](https://img.shields.io/badge/Claude%20Code%20Repos-Index-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Code-Repos-Index)
+
 # Our Smart Home — Agent Onboarding Wiki
 
 ## The Problem
@@ -52,7 +54,18 @@ You have two options:
 
 **Option A — Interactive wizard (recommended)**: If you use [Claude Code](https://docs.anthropic.com/en/docs/claude-code), run the `/init` slash command from this repo. It walks you through an interactive onboarding — asking about your network, devices, services, and household — and generates a completed wiki file for you.
 
-**Option B — Manual**: Copy [`template.md`](template.md) and fill it in by hand with your actual home setup. Keep the headings and machine-readable formatting.
+**Option B — Modular setup**: Run `/setup-wiki` to create a structured `wiki/` directory, then use individual commands to populate each section:
+
+| Command | What it does |
+|---------|-------------|
+| `/setup-wiki` | Creates the wiki directory structure |
+| `/add-lan-map` | Documents your LAN IP map |
+| `/add-service` | Adds a service doc (run once per service) |
+| `/add-mcp` | Documents MCP server configuration |
+| `/add-devices` | Documents smart devices by room |
+| `/add-household` | Documents routines, rules, and preferences |
+
+**Option C — Manual**: Copy [`template.md`](template.md) and fill it in by hand with your actual home setup. Keep the headings and machine-readable formatting.
 
 ### 3. Set Up MCP (Optional but Recommended)
 
@@ -87,3 +100,7 @@ The most important section in the template is the **LAN IP map** — a single ta
 - **Declarative** — describe *what is*, not *how to use it* (agents figure that out)
 - **LAN map as source of truth** — every service references an IP from one canonical table
 - **Living document** — update it when your setup changes; agents re-read on next session
+
+---
+
+For more Claude Code projects, visit [my index](https://github.com/danielrosehill/Claude-Code-Repos-Index).
