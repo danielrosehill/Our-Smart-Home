@@ -48,7 +48,11 @@ Any static file server works — nginx, Caddy, a simple Python HTTP server, or e
 
 ### 2. Fill Out the Template
 
-Copy [`template.md`](template.md) and fill it in with your actual home setup. The template is structured for agent consumption — keep the headings and machine-readable formatting.
+You have two options:
+
+**Option A — Interactive wizard (recommended)**: If you use [Claude Code](https://docs.anthropic.com/en/docs/claude-code), run the `/init` slash command from this repo. It walks you through an interactive onboarding — asking about your network, devices, services, and household — and generates a completed wiki file for you.
+
+**Option B — Manual**: Copy [`template.md`](template.md) and fill it in by hand with your actual home setup. Keep the headings and machine-readable formatting.
 
 ### 3. Set Up MCP (Optional but Recommended)
 
